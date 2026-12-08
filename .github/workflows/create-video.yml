@@ -1,0 +1,37 @@
+
+name: Create ZELIVA Video
+
+on:
+  workflow_dispatch:
+
+jobs:
+  make-video:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get project
+        uses: actions/checkout@v4
+
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Create video
+        run: |
+          mkdir -p output
+          for f in images/*; do
+            [ -f "$f" ] || continue
+            ffmpeg -y -loop 1 -i "$f" -t 5 \
+              -vf "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,zoompan=z='min(zoom+0.001,1.05)':d=150:s=1080x1920:fps=30,format=yuv420p" \
+              -an -c:v libx264 -preset veryfast "output/$(basename "$f").mp4"
+          done
+
+          ffmpeg -y -f concat -safe 0 \
+            -i <(for f in output/*.mp4; do echo "file '$PWD/$f'"; done) \
+            -c:v libx264 -pix_fmt yuv420p -movflags +faststart \
+            output/ZELIVA-VIDEO.mp4
+
+      - name: Save video
+        uses: actions/upload-artifact@v4
+        with:
+          name: ZELIVA-VIDEO
+          path: output/ZELIVA-VIDEO.mp4
+          
