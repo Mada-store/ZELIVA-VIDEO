@@ -1,0 +1,63 @@
+
+name: Create ZELIVA Video
+
+on:
+  workflow_dispatch:
+
+jobs:
+  make-video:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get project
+        uses: actions/checkout@v4
+
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Create video
+        shell: bash
+        run: |
+          set -e
+          mkdir -p output
+          shopt -s nullglob
+
+          files=(images/*)
+          if [ ${#files[@]} -eq 0 ]; then
+            echo "No images found in images folder"
+            exit 1
+          fi
+
+          : > output/list.txt
+          i=0
+
+          for f in "${files[@]}"; do
+            case "$f" in
+              *.jpg|*.jpeg|*.png|*.webp|*.JPG|*.JPEG|*.PNG|*.WEBP)
+                i=$((i+1))
+                out="output/part${i}.mp4"
+
+                ffmpeg -y -loop 1 -i "$f" -t 5 \
+                  -vf "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,zoompan=z='min(zoom+0.001,1.05)':d=150:s=1080x1920:fps=30,format=yuv420p" \
+                  -an -c:v libx264 -preset veryfast "$out"
+
+                echo "file '$PWD/$out'" >> output/list.txt
+                ;;
+            esac
+          done
+
+          if [ "$i" -eq 0 ]; then
+            echo "No supported images found"
+            exit 1
+          fi
+
+          ffmpeg -y -f concat -safe 0 \
+            -i output/list.txt \
+            -c:v libx264 -pix_fmt yuv420p \
+            -movflags +faststart \
+            output/ZELIVA-VIDEO.mp4
+
+      - name: Save video
+        uses: actions/upload-artifact@v4
+        with:
+          name: ZELIVA-VIDEO
+          path: output/ZELIVA-VIDEO.mp4
