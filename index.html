@@ -1,213 +1,217 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#6f243b">
 <title>ZÉLIVA | L'élégance au quotidien</title>
-.brand-hero{
-  text-align:center;
-  padding:42px 18px 36px;
-  margin:12px auto 25px;
-  background:linear-gradient(145deg,#fff8f6,#f4e1e6,#fffaf2);
-  border:1px solid #e8d2d7;
-  border-radius:24px;
-  max-width:900px;
-}
-.brand-logo{
-  color:#70283f;
-  font-family:Georgia,serif;
-  font-size:42px;
-  font-weight:bold;
-  letter-spacing:5px;
-}
-.brand-line{
-  width:65px;
-  height:2px;
-  background:#c6a15b;
-  margin:12px auto;
-}
-.brand-slogan{
-  color:#98714a;
-  font-family:Georgia,serif;
-  font-style:italic;
-  letter-spacing:1px;
-}
-.brand-hero h1{
-  color:#70283f;
-  font-size:27px;
-  margin:25px 0 12px;
-}
-.brand-description{
-  color:#66545a;
-  line-height:1.9;
-  font-size:15px;
-  max-width:500px;
-  margin:0 auto 22px;
-}
-.discover-btn{
-  display:inline-block;
-  background:#70283f;
-  color:white;
-  text-decoration:none;
-  padding:13px 30px;
-  border-radius:30px;
-  font-weight:bold;
-  box-shadow:0 5px 15px #70283f30;
-}
-.discover-btn:hover{
-  background:#8b3653;
-}
-  <style>
-:root{--wine:#70283f;--rose:#f7e8eb;--gold:#c6a15b;--ink:#33252a;--cream:#fffaf7}
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
 *{box-sizing:border-box}
-body{margin:0;background:var(--cream);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.7}
-<header class="brand-hero">
-  <div class="brand-logo">ZÉLIVA</div>
-  <div class="brand-line"></div>
-  <p class="brand-slogan">L'élégance au quotidien</p>
-  <h1>أناقتك تبدأ من هنا ✨</h1>
-  <p class="brand-description">
-    اكتشفي مجموعتنا النسائية المختارة بعناية،
-    حيث تلتقي الراحة بالأناقة.
-  </p>
-  <a class="discover-btn" href="#products">اكتشفي المجموعة</a>
-</header>
-  header{background:linear-gradient(135deg,#fff7f5,#f2dfe4);text-align:center;padding:36px 18px 30px;border-bottom:1px solid #ead7d6}
-.brand{font-family:Georgia,serif;letter-spacing:4px;color:var(--wine);font-size:clamp(38px,8vw,58px);font-weight:bold}
-.tag{color:#76505a;letter-spacing:1px;margin:0}
-.hero{max-width:850px;margin:24px auto 0;padding:0 14px}
-.hero h1{font-size:clamp(23px,5vw,34px);color:var(--wine);margin:8px 0}
-.hero p{margin:5px 0 18px}
-.price{display:inline-block;background:var(--wine);color:white;padding:8px 24px;border-radius:30px;font-size:23px;font-weight:bold;box-shadow:0 5px 18px #70283f25}
-main{max-width:1050px;margin:30px auto;padding:0 16px}
-.section-title{text-align:center;color:var(--wine);font-size:25px;margin:24px 0 16px}
-.products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.product{background:white;border:1px solid #eedfe1;border-radius:18px;overflow:hidden;box-shadow:0 8px 25px #4a25300c}
-.product img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:#f4e8e9}
-.product div{padding:10px 14px;text-align:center;color:var(--wine);font-weight:bold}
-.panel{background:white;border:1px solid #ead9dc;border-radius:20px;padding:22px;max-width:720px;margin:28px auto;box-shadow:0 8px 28px #4a25300c}
-label{display:block;font-weight:bold;margin:12px 0 5px;color:#563542}
-input,select{width:100%;padding:13px;border:1px solid #ddc9ce;border-radius:11px;background:#fffdfd;font:inherit;color:var(--ink)}
-input:focus,select:focus{outline:2px solid #d9b7c1;border-color:var(--wine)}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-button{width:100%;border:0;border-radius:30px;background:#168b55;color:white;padding:15px;font:inherit;font-weight:bold;font-size:17px;margin-top:20px;cursor:pointer}
-button:hover{filter:brightness(.96)}
-.note{font-size:13px;color:#78666b;text-align:center}
-.delivery{background:#fbf1f2;border-radius:14px;padding:13px 16px;margin-top:16px;font-size:14px}
-footer{text-align:center;padding:25px 12px;background:#f3e4e7;color:#704454;margin-top:34px}
-@media(max-width:560px){.products{gap:10px}.product div{font-size:14px;padding:8px}.panel{padding:17px}.grid{grid-template-columns:1fr}}
-.video-showcase{
-  max-width:720px;
-  margin:22px auto 30px;
-  padding:14px;
-  background:#fff;
-  border:1px solid #ead9dc;
-  border-radius:20px;
-  box-shadow:0 8px 28px #4a25300c;
-}
-.promo-video{
-  display:block;
-  width:100%;
-  max-height:620px;
-  object-fit:contain;
-  background:#21151a;
-  border-radius:14px;
-}
-.note{
-  text-align:center;
-  color:#78666b;
-  font-size:13px;
-  margin:10px 0 0;
-}
+body{margin:0;background:#fffaf8;color:#45343a;font-family:'Tajawal',sans-serif}
+header{text-align:center;padding:35px 15px;background:linear-gradient(135deg,#f5dfe5,#fff8f1)}
+.logo{font-family:Georgia,serif;font-size:46px;letter-spacing:5px;color:#a77b42;margin:0}
+.slogan{color:#794558;font-size:17px;letter-spacing:2px}
+.line{width:65px;height:2px;background:#c5a05a;margin:14px auto}
+header p{line-height:1.8}
+.hero{text-align:center;padding:25px 15px}
+h1,h2{color:#81475b}
+.hero h1{font-size:27px}
+.price{font-size:30px;font-weight:800;color:#a77b42}
+.btn{display:inline-block;background:#914c64;color:white;text-decoration:none;padding:13px 27px;border-radius:30px;font-weight:bold}
+.video-section,.products,.order{padding:20px 15px 35px;text-align:center}
+.video-section video{width:100%;max-width:650px;border-radius:16px;box-shadow:0 5px 20px #0002}
+.note{color:#806c70;font-size:14px}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:750px;margin:20px auto}
+.gallery img{width:100%;height:260px;object-fit:cover;border-radius:13px;background:#f3e9e9}
+.order{background:#f8e9ec;padding:30px 15px}
+form{max-width:480px;margin:auto;text-align:right}
+label{display:block;margin:13px 0 5px;font-weight:bold}
+input,select{width:100%;padding:13px;border:1px solid #dfc8ce;border-radius:9px;font-family:inherit;font-size:16px;background:white}
+button{width:100%;border:0;background:#8e4961;color:white;padding:15px;border-radius:30px;font-family:inherit;font-size:18px;font-weight:bold;margin-top:20px}
+.total{background:white;border-radius:12px;padding:15px;margin-top:15px;line-height:2}
+footer{text-align:center;padding:20px;background:#4b303b;color:white}
+@media(max-width:420px){.gallery img{height:200px}.logo{font-size:39px}}
 </style>
 </head>
 <body>
+
 <header>
-  <div class="brand">ZÉLIVA</div>
-  <p class="tag">L'élégance au quotidien</p>
-  <div class="hero">
-    <h1>أناقتك وراحتك تبدأ من هنا</h1>
-    <p>اكتشفي مجموعة البيجامات النسائية من ZÉLIVA، واختاري التصميم والمقاس الذي يناسبك.</p>
-    <div class="price">2,600 دج</div>
-  </div>
+<h1 class="logo">ZÉLIVA</h1>
+<div class="line"></div>
+<div class="slogan">L'élégance au quotidien</div>
+<p>اكتشفي أناقتك مع تشكيلتنا المميزة من البيجامات النسائية</p>
 </header>
 
-<main>
-  <section class="video-showcase">
-  <h2 class="section-title">شاهدي مجموعة ZÉLIVA ✨</h2>
-  <video class="promo-video" controls autoplay muted loop playsinline preload="metadata">
-    <source src="https://raw.githubusercontent.com/Mada-store/ZELIVA-VIDEO/main/images/lv_7699672661818969364_20261210181322.mp4" type="video/mp4">
-    متصفحك لا يدعم تشغيل الفيديو.
-  </video>
-  <p class="note">يمكنك تفعيل الصوت من مشغل الفيديو.</p>
+<section class="hero">
+<h1>أناقتك تبدأ من راحتك</h1>
+<p>اختاري البيجامة التي تناسب ذوقك واستمتعي بإطلالة أنيقة ومريحة.</p>
+<div class="price">2600 دج</div>
+<a class="btn" href="#products">اكتشفي التصاميم</a>
 </section>
-  <h2 class="section-title" id="products">اختاري تصميمك المفضل</h2>
-  <section class="products" aria-label="تصاميم البيجامات">
-    <article class="product"><img src="https://raw.githubusercontent.com/Mada-store/ZELIVA-VIDEO/main/images/IMG_20261208_200736.jpg" alt="البيجامة - التصميم الأول"><div>التصميم الأول</div></article>
-    <article class="product"><img src="https://raw.githubusercontent.com/Mada-store/ZELIVA-VIDEO/main/images/IMG_20261208_200747.jpg" alt="البيجامة - التصميم الثاني"><div>التصميم الثاني</div></article>
-    <article class="product"><img src="https://raw.githubusercontent.com/Mada-store/ZELIVA-VIDEO/main/images/IMG_20261208_200911.jpg" alt="البيجامة - التصميم الثالث"><div>التصميم الثالث</div></article>
-    <article class="product"><img src="https://raw.githubusercontent.com/Mada-store/ZELIVA-VIDEO/main/images/IMG_20261208_200954.jpg" alt="البيجامة - التصميم الرابع"><div>التصميم الرابع</div></article>
-  </section>
 
-  <section class="panel" id="order">
-    <h2 class="section-title" style="margin-top:0">اطلبي الآن</h2>
-    <form id="orderForm">
-      <label for="customer">الاسم واللقب</label>
-      <input id="customer" required placeholder="اكتبي اسمك الكامل">
-      <div class="grid">
-        <div><label for="phone">رقم الهاتف</label><input id="phone" type="tel" required placeholder="05 / 06 / 07"></div>
-        <div><label for="design">التصميم</label>
-          <select id="design" required>
-            <option value="">اختاري التصميم</option>
-            <option>التصميم الأول</option><option>التصميم الثاني</option><option>التصميم الثالث</option><option>التصميم الرابع</option>
-          </select>
-        </div>
-      </div>
-      <label for="size">المقاس</label>
-      <select id="size" required><option value="">اختاري المقاس</option><option>L</option><option>XL</option><option>XXL</option></select>
-      <div class="grid">
-        <div><label for="wilaya">الولاية</label>
-          <select id="wilaya" required>
-            <option value="">اختاري الولاية</option>
-            <option>أدرار</option><option>الشلف</option><option>الأغواط</option><option>أم البواقي</option><option>باتنة</option><option>بجاية</option><option>بسكرة</option><option>بشار</option><option>البليدة</option><option>البويرة</option><option>تمنراست</option><option>تبسة</option><option>تلمسان</option><option>تيارت</option><option>تيزي وزو</option><option>الجزائر</option><option>الجلفة</option><option>جيجل</option><option>سطيف</option><option>سعيدة</option><option>سكيكدة</option><option>سيدي بلعباس</option><option>عنابة</option><option>قالمة</option><option>قسنطينة</option><option>المدية</option><option>مستغانم</option><option>المسيلة</option><option>معسكر</option><option>ورقلة</option><option>وهران</option><option>البيض</option><option>إليزي</option><option>برج بوعريريج</option><option>بومرداس</option><option>الطارف</option><option>تندوف</option><option>تيسمسيلت</option><option>الوادي</option><option>خنشلة</option><option>سوق أهراس</option><option>تيبازة</option><option>ميلة</option><option>عين الدفلى</option><option>النعامة</option><option>عين تموشنت</option><option>غرداية</option><option>غليزان</option><option>تيميمون</option><option>برج باجي مختار</option><option>أولاد جلال</option><option>بني عباس</option><option>عين صالح</option><option>عين قزام</option><option>تقرت</option><option>جانت</option><option>المغير</option><option>المنيعة</option>
-          </select>
-        </div>
-        <div><label for="commune">البلدية</label><input id="commune" required placeholder="اكتبي اسم البلدية"></div>
-      </div>
-      <label for="delivery">طريقة التوصيل</label>
-      <select id="delivery" required><option value="">اختاري طريقة التوصيل</option><option value="office">إلى مكتب التوصيل</option><option value="home">إلى المنزل</option></select>
-      <div class="delivery" id="deliveryInfo">توصيل مدينة تلمسان مجاني. خارج مدينة تلمسان: 400 دج إلى المكتب أو 600 دج إلى المنزل.</div>
-      <div class="delivery"><strong>سعر البيجامة:</strong> 2,600 دج<br><strong>مصاريف التوصيل:</strong> <span id="ship">يتم حسابها بعد اختيار الولاية وطريقة التوصيل</span><br><strong>المجموع:</strong> <span id="total">2,600 دج + التوصيل</span></div>
-      <button type="submit">إرسال الطلب عبر WhatsApp</button>
-      <p class="note">سيتم فتح WhatsApp برسالة طلب جاهزة لمراجعتها وإرسالها.</p>
-    </form>
-  </section>
-</main>
+<section class="video-section">
+<h2>شاهدي أناقة ZÉLIVA</h2>
+<video autoplay muted loop playsinline controls>
+<source src="https://raw.githubusercontent.com/Mada-store/ZELIVA-VIDEO/main/images/lv_7699672661818969364_20261210181322.mp4" type="video/mp4">
+متصفحك لا يدعم تشغيل الفيديو.
+</video>
+<p class="note">شاهدي الفيديو واختاري تصميمك المفضل</p>
+</section>
+
+<section class="products" id="products">
+<h2>اختاري تصميمك المفضل</h2>
+<div class="gallery">
+<img src="https://raw.githubusercontent.com/Mada-store/ZELIVA-VIDEO/main/images/IMG_20261208_200736.jpg" alt="تصميم البيجامة الأول">
+<img src="https://raw.githubusercontent.com/Mada-store/ZELIVA-VIDEO/main/images/IMG_20261208_200747.jpg" alt="تصميم البيجامة الثاني">
+<img src="https://raw.githubusercontent.com/Mada-store/ZELIVA-VIDEO/main/images/IMG_20261208_200911.jpg" alt="تصميم البيجامة الثالث">
+<img src="https://raw.githubusercontent.com/Mada-store/ZELIVA-VIDEO/main/images/IMG_20261208_200954.jpg" alt="تصميم البيجامة الرابع">
+</div>
+<p class="price">السعر: 2600 دج</p>
+<a class="btn" href="#order">اطلبي الآن</a>
+</section>
+
+<section class="order" id="order">
+<h2>أكملي طلبك الآن</h2>
+<p>املئي المعلومات وسنستقبل طلبك مباشرة عبر واتساب.</p>
+
+<form id="orderForm">
+<label for="name">الاسم واللقب</label>
+<input id="name" required placeholder="اكتبي اسمك الكامل">
+
+<label for="phone">رقم الهاتف</label>
+<input id="phone" type="tel" required placeholder="رقم هاتفك">
+
+<label for="design">التصميم المختار</label>
+<select id="design" required>
+<option value="">اختاري التصميم</option>
+<option>التصميم الأول</option>
+<option>التصميم الثاني</option>
+<option>التصميم الثالث</option>
+<option>التصميم الرابع</option>
+</select>
+
+<label for="size">المقاس</label>
+<select id="size" required>
+<option value="">اختاري المقاس</option>
+<option>L</option>
+<option>XL</option>
+<option>XXL</option>
+</select>
+
+<label for="wilaya">الولاية</label>
+<select id="wilaya" required>
+<option value="">اختاري الولاية</option>
+</select>
+
+<label for="commune">البلدية</label>
+<input id="commune" required placeholder="اكتبي اسم البلدية">
+
+<label for="delivery">طريقة التوصيل</label>
+<select id="delivery" required>
+<option value="">اختاري طريقة التوصيل</option>
+<option value="office">إلى المكتب</option>
+<option value="home">إلى المنزل</option>
+</select>
+
+<div class="total">
+<div>سعر البيجامة: 2600 دج</div>
+<div>مصاريف التوصيل: <strong id="shipping">--</strong></div>
+<div><strong>المجموع: <span id="total">--</span></strong></div>
+</div>
+
+<button type="submit">تأكيد الطلب عبر واتساب</button>
+</form>
+</section>
+
 <footer>
-  <strong>ZÉLIVA</strong><br>
-  L'élégance au quotidien<br>
-  <small>أناقة تليق بكِ في كل يوم</small>
+<strong>ZÉLIVA</strong>
+<p>L'élégance au quotidien</p>
+<p>شكراً لثقتك بنا ❤️</p>
 </footer>
+
 <script>
-const wilaya=document.getElementById('wilaya'), commune=document.getElementById('commune'), delivery=document.getElementById('delivery');
-const ship=document.getElementById('ship'), total=document.getElementById('total');
-function shipping(){
-  const isTlemcenCity = wilaya.value === 'تلمسان' && commune.value.trim() === 'تلمسان';
-  if(isTlemcenCity){ship.textContent='مجاني';total.textContent='2,600 دج';return 0;}
-  if(delivery.value==='office'){ship.textContent='400 دج';total.textContent='3,000 دج';return 400;}
-  if(delivery.value==='home'){ship.textContent='600 دج';total.textContent='3,200 دج';return 600;}
-  ship.textContent='يتم حسابها بعد اختيار طريقة التوصيل';total.textContent='2,600 دج + التوصيل';return null;
+const wilayas = [
+"أدرار","الشلف","الأغواط","أم البواقي","باتنة","بجاية","بسكرة","بشار","البليدة","البويرة",
+"تمنراست","تبسة","تلمسان","تيارت","تيزي وزو","الجزائر","الجلفة","جيجل","سطيف","سعيدة",
+"سكيكدة","سيدي بلعباس","عنابة","قالمة","قسنطينة","المدية","مستغانم","المسيلة","معسكر","ورقلة",
+"وهران","البيض","إليزي","برج بوعريريج","بومرداس","الطارف","تندوف","تيسمسيلت","الوادي","خنشلة",
+"سوق أهراس","تيبازة","ميلة","عين الدفلى","النعامة","عين تموشنت","غرداية","غليزان",
+"تيميمون","برج باجي مختار","أولاد جلال","بني عباس","عين صالح","عين قزام","تقرت","جانت","المغير","المنيعة"
+];
+
+const wilaya = document.getElementById("wilaya");
+wilayas.forEach(name => {
+  const option = document.createElement("option");
+  option.value = name;
+  option.textContent = name;
+  wilaya.appendChild(option);
+});
+
+const delivery = document.getElementById("delivery");
+const commune = document.getElementById("commune");
+const shipping = document.getElementById("shipping");
+const total = document.getElementById("total");
+
+function updatePrice(){
+  if(!delivery.value || !wilaya.value){
+    shipping.textContent = "--";
+    total.textContent = "--";
+    return;
+  }
+
+  let cost = 0;
+  if(wilaya.value === "تلمسان" && commune.value.trim() === "تلمسان"){
+    cost = 0;
+  }else if(delivery.value === "office"){
+    cost = 400;
+  }else{
+    cost = 600;
+  }
+
+  shipping.textContent = cost + " دج";
+  total.textContent = (2600 + cost) + " دج";
 }
-[wilaya,commune,delivery].forEach(el=>el.addEventListener('change',shipping));
-commune.addEventListener('input',shipping);
-document.getElementById('orderForm').addEventListener('submit',function(e){
+
+delivery.addEventListener("change",updatePrice);
+wilaya.addEventListener("change",updatePrice);
+commune.addEventListener("input",updatePrice);
+
+document.getElementById("orderForm").addEventListener("submit",function(e){
   e.preventDefault();
-  const fee=shipping();
-  if(fee===null){alert('يرجى اختيار طريقة التوصيل.');return;}
-  const v=id=>document.getElementById(id).value.trim();
-  const msg=`طلب جديد من صفحة ZÉLIVA 🌸%0Aالاسم: ${encodeURIComponent(v('customer'))}%0Aالهاتف: ${encodeURIComponent(v('phone'))}%0Aالتصميم: ${encodeURIComponent(v('design'))}%0Aالمقاس: ${encodeURIComponent(v('size'))}%0Aالولاية: ${encodeURIComponent(v('wilaya'))}%0Aالبلدية: ${encodeURIComponent(v('commune'))}%0Aطريقة التوصيل: ${encodeURIComponent(v('delivery')==='office'?'مكتب التوصيل':'المنزل')}%0Aالسعر: 2600 دج%0Aالتوصيل: ${encodeURIComponent(fee===0?'مجاني':fee+' دج')}%0Aالمجموع: ${2600+fee} دج`;
-  window.open('https://wa.me/213660675533?text='+msg,'_blank');
+
+  if(!delivery.value || !wilaya.value){
+    alert("يرجى إكمال معلومات التوصيل");
+    return;
+  }
+
+  const name = document.getElementById("name").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const design = document.getElementById("design").value;
+  const size = document.getElementById("size").value;
+  const city = wilaya.value;
+  const town = commune.value.trim();
+  const method = delivery.value === "office" ? "المكتب" : "المنزل";
+
+  let cost = 0;
+  if(!(city === "تلمسان" && town === "تلمسان")){
+    cost = delivery.value === "office" ? 400 : 600;
+  }
+
+  const message =
+`طلب جديد من ZÉLIVA
+الاسم: ${name}
+الهاتف: ${phone}
+التصميم: ${design}
+المقاس: ${size}
+الولاية: ${city}
+البلدية: ${town}
+التوصيل: ${method}
+سعر البيجامة: 2600 دج
+التوصيل: ${cost} دج
+المجموع: ${2600 + cost} دج`;
+
+  window.open("https://wa.me/213660675533?text=" + encodeURIComponent(message),"_blank");
 });
 </script>
 </body>
