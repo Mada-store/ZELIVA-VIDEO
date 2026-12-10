@@ -5,11 +5,75 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#6f243b">
 <title>ZÉLIVA | L'élégance au quotidien</title>
-<style>
+.brand-hero{
+  text-align:center;
+  padding:42px 18px 36px;
+  margin:12px auto 25px;
+  background:linear-gradient(145deg,#fff8f6,#f4e1e6,#fffaf2);
+  border:1px solid #e8d2d7;
+  border-radius:24px;
+  max-width:900px;
+}
+.brand-logo{
+  color:#70283f;
+  font-family:Georgia,serif;
+  font-size:42px;
+  font-weight:bold;
+  letter-spacing:5px;
+}
+.brand-line{
+  width:65px;
+  height:2px;
+  background:#c6a15b;
+  margin:12px auto;
+}
+.brand-slogan{
+  color:#98714a;
+  font-family:Georgia,serif;
+  font-style:italic;
+  letter-spacing:1px;
+}
+.brand-hero h1{
+  color:#70283f;
+  font-size:27px;
+  margin:25px 0 12px;
+}
+.brand-description{
+  color:#66545a;
+  line-height:1.9;
+  font-size:15px;
+  max-width:500px;
+  margin:0 auto 22px;
+}
+.discover-btn{
+  display:inline-block;
+  background:#70283f;
+  color:white;
+  text-decoration:none;
+  padding:13px 30px;
+  border-radius:30px;
+  font-weight:bold;
+  box-shadow:0 5px 15px #70283f30;
+}
+.discover-btn:hover{
+  background:#8b3653;
+}
+  <style>
 :root{--wine:#70283f;--rose:#f7e8eb;--gold:#c6a15b;--ink:#33252a;--cream:#fffaf7}
 *{box-sizing:border-box}
 body{margin:0;background:var(--cream);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.7}
-header{background:linear-gradient(135deg,#fff7f5,#f2dfe4);text-align:center;padding:36px 18px 30px;border-bottom:1px solid #ead7d6}
+<header class="brand-hero">
+  <div class="brand-logo">ZÉLIVA</div>
+  <div class="brand-line"></div>
+  <p class="brand-slogan">L'élégance au quotidien</p>
+  <h1>أناقتك تبدأ من هنا ✨</h1>
+  <p class="brand-description">
+    اكتشفي مجموعتنا النسائية المختارة بعناية،
+    حيث تلتقي الراحة بالأناقة.
+  </p>
+  <a class="discover-btn" href="#products">اكتشفي المجموعة</a>
+</header>
+  header{background:linear-gradient(135deg,#fff7f5,#f2dfe4);text-align:center;padding:36px 18px 30px;border-bottom:1px solid #ead7d6}
 .brand{font-family:Georgia,serif;letter-spacing:4px;color:var(--wine);font-size:clamp(38px,8vw,58px);font-weight:bold}
 .tag{color:#76505a;letter-spacing:1px;margin:0}
 .hero{max-width:850px;margin:24px auto 0;padding:0 14px}
@@ -78,7 +142,7 @@ footer{text-align:center;padding:25px 12px;background:#f3e4e7;color:#704454;marg
   </video>
   <p class="note">يمكنك تفعيل الصوت من مشغل الفيديو.</p>
 </section>
-  <h2 class="section-title">اختاري تصميمك المفضل</h2>
+  <h2 class="section-title" id="products">اختاري تصميمك المفضل</h2>
   <section class="products" aria-label="تصاميم البيجامات">
     <article class="product"><img src="https://raw.githubusercontent.com/Mada-store/ZELIVA-VIDEO/main/images/IMG_20261208_200736.jpg" alt="البيجامة - التصميم الأول"><div>التصميم الأول</div></article>
     <article class="product"><img src="https://raw.githubusercontent.com/Mada-store/ZELIVA-VIDEO/main/images/IMG_20261208_200747.jpg" alt="البيجامة - التصميم الثاني"><div>التصميم الثاني</div></article>
